@@ -593,8 +593,40 @@ const styles = `
   /* CAR GRID */
   .car-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 8px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+  }
+
+  @media (min-width: 600px) {
+    .car-grid {
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 8px;
+    }
+  }
+
+  /* Mobile card text scaling */
+  @media (max-width: 599px) {
+    .car-info {
+      padding: 6px 7px 7px;
+    }
+    .car-make {
+      font-size: 7px;
+      letter-spacing: 0.08em;
+      margin-bottom: 1px;
+    }
+    .car-model {
+      font-size: 9px;
+      line-height: 1.2;
+    }
+    .car-badge {
+      font-size: 7px;
+      padding: 1px 4px;
+      margin-top: 4px;
+      letter-spacing: 0.05em;
+    }
+    .car-img-fallback {
+      font-size: 18px;
+    }
   }
 
   .car-card {
